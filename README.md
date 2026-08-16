@@ -5,7 +5,7 @@ Essa API cria os endpoints para realizar as operações de leitura, escrita, edi
 
 ## Deploy
 
-O deploy da API foi feito no Render e pode ser consumido na seguinte [URL]()
+O deploy da API foi feito no Render e pode ser consumido na seguinte [URL](https://inspecao-api-anlw.onrender.com).
 
 ## Como executar
 
@@ -60,7 +60,7 @@ Os três campos são obrigatórios (`400` com mensagem por campo se faltar).
   "risco": "Físico",
   "situacao": "nao_conforme",
   "observacao": "Pia com rachadura (opcional)",
-  "imagens": ["/uploads/xxxxx-....jpg", "/uploads/yyyyy-....jpg"]
+  "imagens": ["https://res.cloudinary.com/<cloud>/image/upload/v.../inspecoes/abc123.jpg", ...]
 }
 ```
 `situacao` aceita apenas `conforme`, `nao_conforme` ou `nao_se_aplica`.
