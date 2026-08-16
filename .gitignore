@@ -1,0 +1,17 @@
+# dependencies
+node_modules/
+
+# build
+dist/
+
+# logs
+npm-debug.log*
+
+# env
+.env
+
+# editor / OS
+.DS_Store
+
+# coverage
+coverage/
